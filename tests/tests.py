@@ -56,44 +56,44 @@ class TestCircle(unittest.TestCase):
         self.assertAlmostEqual(circle.area(0), 0)
 
     def test_area_3(self):
-        self.assertAlmostEqual(circle.area(3), 9 * math.pi)
+        self.assertAlmostEqual(circle.area(3), 28.2743339)
 
     def test_area_6(self):
-        self.assertAlmostEqual(circle.area(6), 36 * math.pi)
+        self.assertAlmostEqual(circle.area(6), 113.0973355)
 
     def test_area_8(self):
-        self.assertAlmostEqual(circle.area(8), 64 * math.pi)
+        self.assertAlmostEqual(circle.area(8), 201.0619298)
 
     def test_area_float(self):
-        self.assertAlmostEqual(circle.area(3.5), 12.25 * math.pi)
+        self.assertAlmostEqual(circle.area(3.5), 38.4845100)
 
     def test_area_small(self):
-        self.assertAlmostEqual(circle.area(0.2), 0.04 * math.pi)
+        self.assertAlmostEqual(circle.area(0.2), 0.1256637)
 
     def test_area_big(self):
-        self.assertAlmostEqual(circle.area(500), 250000 * math.pi)
+        self.assertAlmostEqual(circle.area(500), 785398.1633974)
 
     def test_perimeter_0(self):
         self.assertAlmostEqual(circle.perimeter(0), 0)
 
     def test_perimeter_2(self):
-        self.assertAlmostEqual(circle.perimeter(2), 4 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(2), 12.5663706)
 
     def test_perimeter_7(self):
-        self.assertAlmostEqual(circle.perimeter(7), 14 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(7), 43.9822972)
 
     def test_perimeter_12(self):
-        self.assertAlmostEqual(circle.perimeter(12), 24 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(12), 75.3982237)
 
     def test_perimeter_float(self):
-        self.assertAlmostEqual(circle.perimeter(4.5), 9 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(4.5), 28.2743339)
 
     def test_perimeter_small(self):
-        self.assertAlmostEqual(circle.perimeter(0.05), 0.1 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(0.05), 0.3141593)
 
     def test_perimeter_big(self):
-        self.assertAlmostEqual(circle.perimeter(2000), 4000 * math.pi)
-
+        self.assertAlmostEqual(circle.perimeter(2000), 12566.3706144)
+   
 
 class TestSquare(unittest.TestCase):
 
