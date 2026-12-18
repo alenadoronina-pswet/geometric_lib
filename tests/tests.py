@@ -184,6 +184,55 @@ class TestRectangle(unittest.TestCase):
     def test_perimeter_big(self):
         self.assertEqual(rectangle.perimeter(2000, 7000), 18000)
 
+class TestIncorrectInput(unittest.TestCase):
+
+    def test_circle_negative_area(self):
+        with self.assertRaises(ValueError):
+            circle.area(-5)
+
+    def test_circle_negative_perimeter(self):
+        with self.assertRaises(ValueError):
+            circle.perimeter(-7)
+
+    def test_square_negative_area(self):
+        with self.assertRaises(ValueError):
+            square.area(-4)
+
+    def test_square_negative_perimeter(self):
+        with self.assertRaises(ValueError):
+            square.perimeter(-8)
+
+    def test_square_perimeter_str(self):
+        with self.assertRaises(TypeError):
+            square.perimeter("abc")
+
+    def test_rectangle_negative_area(self):
+        with self.assertRaises(ValueError):
+            rectangle.area(-3, 7)
+
+    def test_rectangle_negative_perimeter(self):
+        with self.assertRaises(ValueError):
+            rectangle.perimeter(5, -8)
+
+    def test_rectangle_area_str(self):
+        with self.assertRaises(TypeError):
+            rectangle.area("abc", 3)
+
+    def test_triangle_negative_area(self):
+        with self.assertRaises(ValueError):
+            triangle.area(6, -4)
+
+    def test_triangle_negative_perimeter(self):
+        with self.assertRaises(ValueError):
+            triangle.perimeter(-3, 4, 5)
+
+    def test_triangle_wrong_sides(self):
+        with self.assertRaises(ValueError):
+            triangle.perimeter(2, 3, 10)
+
+    def test_triangle_perimeter_str(self):
+        with self.assertRaises(TypeError):
+            triangle.perimeter("a", "b", "c")
 
 if __name__ == "__main__":
     unittest.main()
